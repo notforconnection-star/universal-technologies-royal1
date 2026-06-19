@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Log In | Universal Technologies</title>
+<link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+<div class="auth-wrap">
+  <div class="auth-visual">
+    <div class="auth-visual-content">
+      <img src="images/hero-illustration.svg" alt="Service portal illustration" />
+      <div class="auth-visual-title">Welcome back</div>
+      <p class="auth-visual-sub">Track your orders, download completed documents, and manage your applications — all from one dashboard.</p>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-card">
+      <div class="auth-logo-row">
+        <div class="emblem" id="emblemHolder"></div>
+        <div style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:19px;color:var(--navy)">Universal Technologies</div>
+      </div>
+      <h1 class="auth-title">Log In to Your Account</h1>
+      <p class="auth-sub">Access your dashboard, orders & documents</p>
+
+      <form id="loginForm" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label">Mobile Number or Email</label>
+          <input class="form-input" type="text" placeholder="+91 XXXXX XXXXX or email" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-input" type="password" placeholder="Enter your password" required />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px">
+          <label style="display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--muted)">
+            <input type="checkbox" /> Remember me
+          </label>
+          <a href="#" style="font-size:12.5px;color:var(--maroon);font-weight:600">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-royal btn-block">Log In →</button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+      <button class="btn btn-outline btn-block" style="margin-bottom:0">📱 Continue with OTP</button>
+
+      <p class="auth-switch">Don't have an account? <a href="signup.html">Create one →</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/shared.js"></script>
+<script>
+  document.getElementById('emblemHolder').innerHTML = emblemSVG(36, '#C9A24B');
+
+  function handleLogin(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    btn.textContent = 'Logging in...';
+    btn.disabled = true;
+    setTimeout(() => { window.location.href = 'dashboard.html'; }, 900);
+  }
+</script>
+</body>
+</html>

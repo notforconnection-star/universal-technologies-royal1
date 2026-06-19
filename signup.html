@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign Up | Universal Technologies</title>
+<link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+<div class="auth-wrap">
+  <div class="auth-visual">
+    <div class="auth-visual-content">
+      <img src="images/hero-illustration.svg" alt="Service portal illustration" />
+      <div class="auth-visual-title">Join thousands who've gone paperless</div>
+      <p class="auth-visual-sub">Create your free account to apply for services, track orders, and download your documents anytime.</p>
+    </div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-card">
+      <div class="auth-logo-row">
+        <div class="emblem" id="emblemHolder"></div>
+        <div style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:19px;color:var(--navy)">Universal Technologies</div>
+      </div>
+      <h1 class="auth-title">Create Your Account</h1>
+      <p class="auth-sub">Takes less than a minute</p>
+
+      <form id="signupForm" onsubmit="handleSignup(event)">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input class="form-input" placeholder="First name" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input class="form-input" placeholder="Last name" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mobile Number</label>
+          <input class="form-input" type="tel" placeholder="+91 XXXXX XXXXX" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Create Password</label>
+          <input class="form-input" type="password" placeholder="At least 8 characters" required />
+        </div>
+        <div class="auth-check-row">
+          <input type="checkbox" required />
+          <span>I agree to the <a href="#" style="color:var(--maroon);font-weight:600">Terms of Service</a> & <a href="#" style="color:var(--maroon);font-weight:600">Privacy Policy</a></span>
+        </div>
+        <button type="submit" class="btn btn-royal btn-block">Create Account →</button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+      <button class="btn btn-outline btn-block" style="margin-bottom:0">📱 Sign Up with OTP</button>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in →</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/shared.js"></script>
+<script>
+  document.getElementById('emblemHolder').innerHTML = emblemSVG(36, '#C9A24B');
+
+  function handleSignup(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    btn.textContent = 'Creating account...';
+    btn.disabled = true;
+    setTimeout(() => { window.location.href = 'dashboard.html'; }, 900);
+  }
+</script>
+</body>
+</html>

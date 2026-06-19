@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Visit Us | Universal Technologies</title>
+<link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+<main class="page-wrap">
+
+  <section class="section cream jali-bg" style="padding-top:56px">
+    <div class="section-head reveal">
+      <p class="eyebrow">Get In Touch</p>
+      <h2 class="h-display h2">Visit Us or Connect Online</h2>
+      <p class="h-sub">Available in-store and online. Most queries answered within the hour.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start" id="contactGrid">
+      <div class="reveal">
+        <div style="display:flex;gap:14px;margin-bottom:20px">
+          <div style="width:46px;height:46px;border-radius:12px;background:var(--sandstone);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0">📍</div>
+          <div><div style="font-size:11px;font-weight:700;color:var(--gold-dark);letter-spacing:1.5px;text-transform:uppercase">Address</div><div style="font-size:14px;color:var(--navy);font-weight:500;margin-top:3px">Universal Technologies, Shop No. 12, Main Market, Your City — 500001</div></div>
+        </div>
+        <div style="display:flex;gap:14px;margin-bottom:20px">
+          <div style="width:46px;height:46px;border-radius:12px;background:var(--sandstone);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0">📞</div>
+          <div><div style="font-size:11px;font-weight:700;color:var(--gold-dark);letter-spacing:1.5px;text-transform:uppercase">Phone / WhatsApp</div><div style="font-size:14px;color:var(--navy);font-weight:500;margin-top:3px">+91 98765 43210</div></div>
+        </div>
+        <div style="display:flex;gap:14px;margin-bottom:20px">
+          <div style="width:46px;height:46px;border-radius:12px;background:var(--sandstone);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0">✉️</div>
+          <div><div style="font-size:11px;font-weight:700;color:var(--gold-dark);letter-spacing:1.5px;text-transform:uppercase">Email</div><div style="font-size:14px;color:var(--navy);font-weight:500;margin-top:3px">info@universaltechnologies.in</div></div>
+        </div>
+        <div style="display:flex;gap:14px;margin-bottom:28px">
+          <div style="width:46px;height:46px;border-radius:12px;background:var(--sandstone);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0">🕐</div>
+          <div><div style="font-size:11px;font-weight:700;color:var(--gold-dark);letter-spacing:1.5px;text-transform:uppercase">Working Hours</div><div style="font-size:14px;color:var(--navy);font-weight:500;margin-top:3px">Mon–Sat: 9AM–8PM · Sunday: 10AM–4PM</div></div>
+        </div>
+
+        <div style="margin-bottom:28px">
+          <div style="font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--maroon);margin-bottom:14px">Follow Us</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a href="https://wa.me/919876543210" target="_blank" class="btn btn-sm" style="background:#25D366;color:#fff">💬 WhatsApp</a>
+            <a href="#" class="btn btn-sm btn-outline">📘 Facebook</a>
+            <a href="#" class="btn btn-sm btn-outline">📸 Instagram</a>
+            <a href="#" class="btn btn-sm btn-outline">▶️ YouTube</a>
+          </div>
+        </div>
+
+        <div style="background:var(--white);border-radius:var(--radius);height:240px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;border:1px solid rgba(122,31,43,0.08);box-shadow:var(--shadow-soft)">
+          <div style="font-size:34px">🗺️</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:600">Google Maps</div>
+          <a href="https://maps.google.com" target="_blank" style="color:var(--maroon);font-size:13px;font-weight:700">Open in Maps →</a>
+        </div>
+      </div>
+
+      <div class="reveal" style="background:var(--white);border-radius:var(--radius-lg);padding:32px;border:1px solid rgba(122,31,43,0.08);box-shadow:var(--shadow-soft)">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;color:var(--navy);margin-bottom:22px">Send Us a Message</h3>
+        <div id="contactFormWrap">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" placeholder="Enter your name" /></div>
+          <div class="form-group"><label class="form-label">Mobile Number</label><input class="form-input" placeholder="+91 XXXXX XXXXX" /></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" placeholder="your@email.com" /></div>
+          <div class="form-group"><label class="form-label">Service Interested In</label><input class="form-input" placeholder="e.g. PAN Card, ITR Filing" /></div>
+          <div class="form-group"><label class="form-label">Your Message</label><textarea class="form-input" rows="4" placeholder="Tell us how we can help..." style="resize:vertical"></textarea></div>
+          <button class="btn btn-royal btn-block" onclick="submitContact()">Send Message →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/shared.js"></script>
+<script>
+  renderNavbar('contact.html', true);
+  renderFooter();
+  renderWaFab();
+
+  function submitContact() {
+    document.getElementById('contactFormWrap').innerHTML = `
+      <div style="text-align:center;padding:32px 0">
+        <div style="font-size:40px;margin-bottom:12px">✅</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:19px;color:var(--navy);margin-bottom:8px">Message Received!</div>
+        <div style="font-size:13px;color:var(--muted)">We'll reply within 1 hour via WhatsApp or email.</div>
+      </div>
+    `;
+  }
+</script>
+</body>
+</html>
